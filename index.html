@@ -2,7 +2,6 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-89ERW358RK"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -10,29 +9,32 @@
   gtag('js', new Date());
   gtag('config', 'G-89ERW358RK');
 </script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>2 &amp; 3 Bedroom Apartments for Rent in Apple Valley, CA | Muni Properties</title>
-<meta name="description" content="Fully remodeled 2- and 3-bedroom apartments for rent in Desert Knolls, Apple Valley, CA. Two full baths, gas fireplace, and a mile from St. Mary Medical Center.">
+<meta name="description" content="Fully remodeled 2- and 3-bedroom apartments for rent in Apple Valley, CA. Two full baths, gas fireplace, and a mile from St. Mary Medical Center.">
 <link rel="canonical" href="https://muniproperties.com/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#C85A2E">
 <meta property="og:site_name" content="Muni Properties">
 <meta property="og:title" content="2 &amp; 3 Bedroom Apartments for Rent in Apple Valley, CA">
-<meta property="og:description" content="Fully remodeled 2- and 3-bedroom apartments for rent in Desert Knolls, Apple Valley, CA.">
+<meta property="og:description" content="Fully remodeled 2- and 3-bedroom apartments for rent in Apple Valley, CA.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://muniproperties.com/">
 <meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://muniproperties.com/share-card.jpg">
+<meta property="og:image" content="https://muniproperties.com/share-card-apple-valley.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Muni Properties: fully remodeled 2 and 3 bedroom homes in Desert Knolls, Apple Valley, CA">
+<meta property="og:image:alt" content="Muni Properties: fully remodeled 2 and 3 bedroom homes in Apple Valley, CA">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "ApartmentComplex",
   "name": "Muni Properties",
+  "telephone": "+1-760-282-1193",
+  "email": "16016muni@gmail.com",
   "url": "https://muniproperties.com/",
-  "description": "Fully remodeled two- and three-bedroom apartment homes for rent in Desert Knolls, Apple Valley, CA.",
+  "description": "Fully remodeled two- and three-bedroom apartment homes for rent in Apple Valley, CA.",
   "image": [
     "https://muniproperties.com/photos/great-room.jpg",
     "https://muniproperties.com/photos/living-fireplace.jpg",
@@ -40,13 +42,10 @@
   ],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "15978 Muni Road",
     "addressLocality": "Apple Valley",
     "addressRegion": "CA",
-    "postalCode": "92307",
     "addressCountry": "US"
   },
-  "hasMap": "https://www.google.com/maps/search/?api=1&query=15978+Muni+Rd+Apple+Valley+CA+92307",
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "Gas-burning fireplace", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Heating and cooling", "value": true },
@@ -374,14 +373,60 @@
     background: var(--bg);
   }
 
-  .hero-address {
-    font-family: var(--font-serif);
-    font-style: italic;
-    font-size: 1.02rem;
+
+  /* ------- Leasing and accessible hero actions ------- */
+  #leasing, #residences { scroll-margin-top: 88px; }
+  .hero .btn-primary {
+    background: #8B371B;
+    border-color: #8B371B;
+  }
+  .hero .btn-primary:hover { background: #702D16; border-color: #702D16; }
+  .hero .btn-ghost { background: var(--bg); }
+  .hero .btn-ghost:hover { background: var(--surface); }
+  .leasing-section { background: var(--bg); }
+  .leasing-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+    gap: 28px clamp(28px, 5vw, 70px);
+    align-items: center;
+    padding: clamp(22px, 4.5vw, 52px);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+  }
+  .leasing-card .h-serif { margin: 0 0 .45em; }
+  .leasing-card .eyebrow { margin-bottom: .75em; }
+  :root[data-theme="dark"] :is(.hero, .leasing-card) .eyebrow,
+  :root[data-theme="dark"] .hero .display em { color: #FFB78F; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) :is(.hero, .leasing-card) .eyebrow,
+    :root:not([data-theme="light"]) .hero .display em { color: #FFB78F; }
+  }
+  .leasing-card p:last-child { margin-bottom: 0; }
+  .leasing-links { display: grid; gap: 10px; }
+  .leasing-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    min-height: 56px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-lg);
+    background: var(--bg);
+    padding: 10px 16px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  .leasing-link:hover { border-color: var(--ink); }
+  .leasing-link > span:first-child { min-width: 0; }
+  .leasing-link .action-label {
+    display: block;
+    font-size: .75rem;
     color: var(--ink-soft);
-    opacity: 0.9;
-    letter-spacing: 0.005em;
-    margin: 0;
+  }
+  .footer-grid a[href^="mailto:"] { overflow-wrap: anywhere; }
+  @media (max-width: 660px) {
+    .leasing-card { grid-template-columns: 1fr; }
   }
 
   /* ------- Highlights band ------- */
@@ -725,7 +770,7 @@
   }
   .footer-grid {
     display: grid;
-    grid-template-columns: 1.4fr 1fr;
+    grid-template-columns: 1.1fr 1fr 1fr;
     gap: 32px;
     padding-bottom: 48px;
     border-bottom: 1px solid var(--line);
@@ -787,6 +832,8 @@
   }
 
   @media (max-width: 480px) {
+    .hero-content { padding-block: clamp(44px, 12vw, 62px); }
+    .hero .cta-row { margin-bottom: 1.35em; }
     .cta-row { flex-direction: column; align-items: stretch; }
     .cta-row .btn { width: 100%; }
     .feature-list { grid-template-columns: 1fr; }
@@ -796,9 +843,48 @@
     .gallery-row-3 { grid-template-columns: 1fr; }
   }
 
+  @media (max-width: 360px) {
+    .nav { gap: 8px; }
+    .nav .brand { font-size: 1.03rem; gap: 7px; }
+    .nav > .btn { padding-inline: 1.1em; }
+    .hero .display { font-size: 2.15rem; }
+    .leasing-link { padding-inline: 12px; }
+    .leasing-link > span[aria-hidden] { display: none; }
+  }
+
   @media (prefers-reduced-motion: reduce) {
     * { transition: none !important; animation: none !important; }
     .photo:hover img { transform: none; }
+  }
+  /* Homepage property navigation and availability */
+  #properties, #reservation { scroll-margin-top: 88px; }
+  .homepage-nav { background: var(--surface); border-bottom: 1px solid var(--line); }
+  .homepage-nav .container { display: flex; gap: 3px; }
+  .homepage-nav a {
+    display: flex; align-items: center; justify-content: center;
+    min-height: 52px; padding: 8px clamp(10px, 2vw, 22px);
+    color: var(--ink-soft); font-weight: 650; font-size: .9rem;
+    text-align: center; line-height: 1.15;
+    border-bottom: 3px solid transparent;
+  }
+  .homepage-nav a:hover, .homepage-nav a[aria-current] {
+    background: var(--bg); color: var(--ink); border-bottom-color: var(--rust);
+  }
+  .property-list, .reservation-card { margin-inline: auto; max-width: 770px; }
+  .property-card, .reservation-card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius-lg); padding: clamp(22px, 5vw, 48px);
+  }
+  .property-card h3 { margin: 0 0 .4em; color: var(--ink); font-family: var(--font-serif); font-size: 1.7rem; font-weight: 600; }
+  .property-facts { margin-bottom: .7em; font-weight: 600; color: var(--ink-soft); }
+  .property-card .btn, .reservation-card .btn { background: #8B371B; border-color: #8B371B; color: #FFF7E6; white-space: normal; text-align: center; }
+  .property-card .btn:hover, .reservation-card .btn:hover { background: #702D16; border-color: #702D16; }
+  .reservation-section { background: var(--bg); padding-top: 0; }
+  .reservation-card .h-serif, .property-list .h-serif { margin-bottom: .4em; }
+  .reservation-card .eyebrow, .property-list .eyebrow { margin-bottom: .7em; }
+  @media (max-width: 520px) {
+    .homepage-nav .container { padding-inline: 12px; }
+    .homepage-nav a:not(:first-child) { flex: 1; }
   }
 </style>
 </head>
@@ -816,6 +902,13 @@
     <a class="btn btn-ghost" href="https://muni.twa.rentmanager.com/ApplyNow?unitID=14&amp;locations=1" target="_blank" rel="noopener">Apply</a>
   </div>
 </header>
+<nav class="homepage-nav" aria-label="Homepage sections">
+  <div class="container">
+    <a href="#top" aria-current="location">Home</a>
+    <a href="#properties">Available properties</a>
+    <a href="#reservation">Check availability</a>
+  </div>
+</nav>
 
 <section class="hero" id="top">
   <div class="hero-scene" aria-hidden="true">
@@ -884,16 +977,15 @@
   </div>
 
   <div class="container hero-content">
-    <p class="eyebrow">Desert Knolls · Apple Valley, CA</p>
-    <h1 class="display">Fully remodeled homes in the <em>heart</em> of Desert Knolls.</h1>
-    <p class="hero-sub">Fully remodeled two- and three-bedroom apartment homes for rent in Apple Valley. A mile from St. Mary Medical Center, minutes from shopping, schools, and Highway 18.</p>
-    <div class="cta-row">
+    <p class="eyebrow">Apple Valley, California</p>
+    <h1 class="display">Fully remodeled apartments in <em>Apple Valley.</em></h1>
+    <p class="hero-sub">Two- and three-bedroom homes with updated kitchens and gas fireplaces. A mile from St. Mary Medical Center, minutes from shopping and Highway 18.</p>
+    <div class="cta-row" aria-label="Leasing options">
       <a class="btn btn-primary btn-lg" href="https://muni.twa.rentmanager.com/ApplyNow?unitID=14&amp;locations=1" target="_blank" rel="noopener">
         Apply to rent <span class="arrow" aria-hidden="true">→</span>
       </a>
-      <a class="btn btn-ghost btn-lg" href="#residences">See the homes</a>
+      <a class="btn btn-ghost btn-lg" href="#leasing">Ask about rent or tours</a>
     </div>
-    <p class="hero-address">15978 Muni Road · Apple Valley, CA 92307</p>
   </div>
 </section>
 
@@ -914,6 +1006,61 @@
     <div class="highlight">
       <p class="highlight-num">0.3 mi</p>
       <p class="highlight-label">To Desert Mountain Plaza</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="properties" aria-labelledby="properties-title">
+  <div class="container">
+    <div class="property-list">
+      <h2 class="h-serif" id="properties-title">Available properties</h2>
+      <p>Contact leasing for current openings and rent.</p>
+      <article class="property-card">
+        <h3>Apple Valley apartments</h3>
+        <p class="property-facts">Apple Valley, CA · 2- and 3-bedroom homes</p>
+        <a class="btn btn-primary" href="#reservation">Ask about availability <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section reservation-section" id="reservation" aria-labelledby="reservation-title">
+  <div class="container">
+    <div class="reservation-card">
+      <h2 class="h-serif" id="reservation-title">Check availability</h2>
+      <p>For current openings and rent, call or email leasing. Let us know which property you're interested in and the best number to reach you.</p>
+      <div class="leasing-links">
+        <a class="leasing-link" href="tel:+17602821193">
+          <span><span class="action-label">Call leasing</span>760-282-1193</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="leasing-link" href="mailto:16016muni@gmail.com?subject=Availability%20question">
+          <span><span class="action-label">Email leasing</span>16016muni@gmail.com</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section leasing-section" id="leasing" aria-labelledby="leasing-title">
+  <div class="container">
+    <div class="leasing-card">
+      <div>
+        <p class="eyebrow">Leasing inquiries</p>
+        <h2 class="h-serif" id="leasing-title">Ask us about a home.</h2>
+        <p>Call or email for current rent, available apartments, or to arrange a tour. You don't need to start an application to ask a question.</p>
+      </div>
+      <div class="leasing-links">
+        <a class="leasing-link" href="tel:+17602821193">
+          <span><span class="action-label">Call leasing</span>760-282-1193</span>
+          <span aria-hidden="true">→</span>
+        </a>
+        <a class="leasing-link" href="mailto:16016muni@gmail.com">
+          <span><span class="action-label">Email leasing</span>16016muni@gmail.com</span>
+          <span aria-hidden="true">→</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -976,14 +1123,13 @@
   <div class="container two-col">
     <div class="col-text">
       <p class="eyebrow">The neighborhood</p>
-      <h2 class="h-serif">One of Apple Valley's most settled neighborhoods.</h2>
-      <p>Desert Knolls has quiet streets, mature trees, and St. Mary Medical Center a mile up the road &mdash; a quick commute for the nurses, techs, and physicians who work there. Desert Mountain Plaza is a third of a mile away. Apple Valley Center &mdash; grocery, restaurants, and everyday shopping &mdash; sits about half a mile up the road.</p>
+      <h2 class="h-serif">Around Apple Valley.</h2>
+      <p>St. Mary Medical Center is about a mile away. Desert Mountain Plaza is a third of a mile away. Apple Valley Center &mdash; grocery, restaurants, and everyday shopping &mdash; sits about half a mile up the road.</p>
       <p>Victorville Amtrak is two minutes by car for trips down the hill. Highway 18 puts Big Bear, Lake Arrowhead, and the rest of the mountains inside an hour.</p>
     </div>
     <div class="schools-card">
       <p class="small-label">Assigned schools</p>
       <ul class="school-list">
-        <li><span>Desert Knolls</span><span class="school-level">Elementary</span></li>
         <li><span>Granite Hills</span><span class="school-level">High</span></li>
         <li><span>Academy for Academic Excellence</span><span class="school-level">K&ndash;12</span></li>
       </ul>
@@ -993,7 +1139,7 @@
 
 <section class="location">
   <div class="container">
-    <p class="eyebrow">Find us</p>
+    <p class="eyebrow">The area</p>
     <div class="location-card">
       <div class="location-visual" aria-hidden="true">
         <svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice">
@@ -1013,15 +1159,14 @@
         </svg>
       </div>
       <div class="location-text">
-        <p class="address-big">15978 Muni Road</p>
-        <p class="address-sub">Apple Valley, CA 92307</p>
+        <p class="address-big">Apple Valley, CA</p>
         <ul class="nearby">
           <li><span class="place">St. Mary Medical Center</span><span class="dist">1 mi</span></li>
           <li><span class="place">Desert Mountain Plaza</span><span class="dist">0.3 mi</span></li>
           <li><span class="place">Apple Valley Center</span><span class="dist">0.5 mi</span></li>
           <li><span class="place">Victorville Amtrak</span><span class="dist">2 min drive</span></li>
         </ul>
-        <a class="link-out" href="https://www.google.com/maps/search/?api=1&query=15978+Muni+Rd+Apple+Valley+CA+92307" target="_blank" rel="noopener">Open in Google Maps <span aria-hidden="true">↗</span></a>
+        <a class="link-out" href="#leasing">Contact leasing for tour directions <span aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
@@ -1029,8 +1174,8 @@
 
 <section class="cta-band">
   <div class="container cta-band-inner">
-    <h2 class="h-serif">Make Desert Knolls <em>home</em>.</h2>
-    <p>Applications go through our secure resident portal and take about ten minutes. Current openings and pricing are listed there.</p>
+    <h2 class="h-serif">Make Apple Valley <em>home</em>.</h2>
+    <p>Ready to apply? You can apply online through Rent Manager. <a href="#leasing" style="text-decoration:underline;text-underline-offset:.2em;">Contact leasing</a> first to confirm rent and availability.</p>
     <a class="btn btn-primary btn-lg" href="https://muni.twa.rentmanager.com/ApplyNow?unitID=14&amp;locations=1" target="_blank" rel="noopener">
       Apply to rent <span class="arrow" aria-hidden="true">→</span>
     </a>
@@ -1041,10 +1186,17 @@
   <div class="container footer-grid">
     <div>
       <p class="brand-footer">Muni Properties</p>
-      <p class="muted-text">15978 Muni Road<br>Apple Valley, CA 92307</p>
+      <p class="muted-text">Apple Valley, CA</p>
     </div>
     <div>
-      <p class="small-label">Residents</p>
+      <p class="small-label">Leasing</p>
+      <p>
+        <a href="tel:+17602821193">760-282-1193</a><br>
+        <a href="mailto:16016muni@gmail.com">16016muni@gmail.com</a>
+      </p>
+    </div>
+    <div>
+      <p class="small-label">Applications &amp; residents</p>
       <p>
         <a href="https://muni.twa.rentmanager.com/ApplyNow?unitID=14&amp;locations=1" target="_blank" rel="noopener">Apply online</a><br>
         <a href="https://muni.twa.rentmanager.com/" target="_blank" rel="noopener">Resident portal</a>
@@ -1062,7 +1214,15 @@
     <p class="small muted-text footer-privacy">This site uses Google Analytics, which sets cookies, to measure how visitors use it. <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses this data</a> &middot; <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Opt out</a></p>
   </div>
 </footer>
+
 <script>
+  const tabs = [...document.querySelectorAll('.homepage-nav a')];
+  function updateSelectedSection() {
+    const selected = tabs.find(link => link.hash === location.hash) || tabs[0];
+    tabs.forEach(link => link === selected ? link.setAttribute('aria-current','location') : link.removeAttribute('aria-current'));
+  }
+  updateSelectedSection();
+  window.addEventListener('hashchange',updateSelectedSection);
   // Sends an apply_click event to Google Analytics, noting which button was used.
   document.addEventListener('click', function (e) {
     var link = e.target.closest('a[href*="/ApplyNow"]');
